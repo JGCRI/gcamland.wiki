@@ -31,6 +31,10 @@ plotRegionalLandAllocation(scenInfo)
 
 If you have used `run_ensemble`, all results are saved to as `rds` files in the output directory automatically.
 
+## Modifying the future scenario information
+
+Changes in land allocation in the future occur due to changes in yield or price of commodities. Both of these values can be easily changed from the current defaults by modifying their values in the `inst/extdata/scenario-data` folder. Yield changes are currently input as productivity growth, measured in % per year. Prices are currently in 1975$/kg for most commodities and 1975$/m^3 for Forest, but could be input in any unit as long as it is consistent.
+
 ## Modifying the initialization data
 
 There are several modifications users may want to make to the initialization data, with differing degrees of difficulty. Some of these options are listed here:
